@@ -1,0 +1,336 @@
+/* Базовые настройки */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth; /* Плавная прокрутка при клике на меню */
+}
+
+body {
+    background-color: #fcfdf9;
+    color: #2c3e2e;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section {
+    padding: 60px 0;
+}
+
+.section-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #1e4620;
+}
+
+/* Шапка сайта */
+.header {
+    background-color: #ffffff;
+    border-bottom: 2px solid #e8f5e9;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2e7d32;
+    text-decoration: none;
+}
+
+.nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.nav a:hover {
+    color: #2e7d32;
+}
+
+.cart-box {
+    background-color: #fff59d;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 15px;
+    color: #1b5e20;
+}
+
+/* Экран 1: Главный баннер */
+.hero {
+    padding: 30px 0;
+}
+
+.hero-banner {
+    background: linear-gradient(135deg, #dcedc8 0%, #fff59d 100%);
+    border-radius: 24px;
+    padding: 60px;
+    display: flex;
+    align-items: center;
+    min-height: 420px;
+}
+
+.hero-card {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 500px;
+    box-shadow: 0 10px 25px rgba(46, 125, 50, 0.1);
+}
+
+.hero-card h1 {
+    font-size: 34px;
+    color: #1b5e20;
+    margin-bottom: 15px;
+}
+
+.hero-card p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.btn-green {
+    display: inline-block;
+    background-color: #43a047;
+    color: #ffffff;
+    padding: 14px 28px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-green:hover {
+    background-color: #2e7d32;
+}
+
+/* Экран 2: Категории */
+.grid-5 {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+.cat-card {
+    padding: 25px 20px;
+    border-radius: 18px;
+    text-align: center;
+    transition: transform 0.2s;
+    cursor: pointer;
+}
+
+.cat-card:hover {
+    transform: translateY(-5px);
+}
+
+.cat-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.cat-card h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.cat-card span {
+    font-size: 13px;
+    color: #555;
+}
+
+/* Пастельные желто-зеленые цвета для категорий */
+.bg-yellow { background-color: #fff9c4; }
+.bg-green-light { background-color: #e8f5e9; }
+.bg-yellow-soft { background-color: #fffde7; border: 1px solid #fff59d; }
+.bg-lime { background-color: #f1f8e9; }
+.bg-mint { background-color: #e0f2f1; }
+
+/* Экран 3: Преимущества */
+.benefits-bg {
+    background-color: #f4f9f4;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.benefit-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #e0eedc;
+}
+
+.benefit-icon {
+    font-size: 32px;
+}
+
+.benefit-item h4 {
+    font-size: 16px;
+    color: #1b5e20;
+    margin-bottom: 4px;
+}
+
+.benefit-item p {
+    font-size: 13px;
+    color: #666;
+}
+
+/* Экраны 4 и 5: Карточки товаров */
+.product-card {
+    background-color: #ffffff;
+    border: 1px solid #e8f5e9;
+    border-radius: 18px;
+    padding: 20px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: box-shadow 0.2s;
+}
+
+.product-card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    padding: 4px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.badge-yellow {
+    background-color: #fdd835;
+    color: #333;
+}
+
+.badge-green {
+    background-color: #81c784;
+    color: #fff;
+}
+
+.product-img {
+    font-size: 70px;
+    text-align: center;
+    margin: 25px 0;
+}
+
+.product-card h3 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.weight {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #1b5e20;
+}
+
+.btn-buy {
+    margin-top: 15px;
+    width: 100%;
+    padding: 12px;
+    background-color: #fdd835;
+    color: #1b5e20;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn-buy:hover {
+    background-color: #fbc02d;
+}
+
+/* Экран 6: Промо-форма */
+.promo-section {
+    background-color: #fffde7;
+}
+
+.promo-box {
+    background-color: #e8f5e9;
+    padding: 50px;
+    border-radius: 24px;
+    text-align: center;
+}
+
+.promo-box h2 {
+    color: #1b5e20;
+    margin-bottom: 10px;
+}
+
+.promo-box p {
+    color: #444;
+    margin-bottom: 25px;
+}
+
+.promo-form {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.promo-form input {
+    padding: 14px 20px;
+    border: 1px solid #a5d6a7;
+    border-radius: 12px;
+    font-size: 15px;
+    width: 240px;
+}
+
+.form-msg {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+/* Подвал */
+.footer {
+    background-color: #1b5e20;
+    color: #ffffff;
+    padding: 40px 0;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

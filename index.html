@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Поляна — свежие продукты с доставкой</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка сайта (Навигация) -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">🌿 Поляна</a>
+            <nav class="nav">
+                <a href="#hero">Главная</a>
+                <a href="#categories">Категории</a>
+                <a href="#benefits">Преимущества</a>
+                <a href="#hits">Хиты продаж</a>
+                <a href="#new">Новинки</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+            <div class="cart-box">
+                <span>Корзина: <b id="cart-count">0</b></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ЭКРАН 1: Главный баннер -->
+    <section id="hero" class="hero">
+        <div class="container hero-banner">
+            <div class="hero-card">
+                <h1>Свежие продукты к вашему столу!</h1>
+                <p>Фермерские овощи, фрукты, молочная продукция и выпечка с доставкой за 45 минут.</p>
+                <a href="#hits" class="btn-green">Перейти к покупкам</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ЭКРАН 2: Категории -->
+    <section id="categories" class="section">
+        <div class="container">
+            <h2 class="section-title">Категории</h2>
+            <div class="grid-5">
+                <div class="cat-card bg-yellow">
+                    <div class="cat-icon">🥕</div>
+                    <h3>Овощи и фрукты</h3>
+                    <span>более 150 товаров</span>
+                </div>
+                <div class="cat-card bg-green-light">
+                    <div class="cat-icon">🥛</div>
+                    <h3>Молочная продукция</h3>
+                    <span>более 80 товаров</span>
+                </div>
+                <div class="cat-card bg-yellow-soft">
+                    <div class="cat-icon">🥐</div>
+                    <h3>Свежая выпечка</h3>
+                    <span>более 45 товаров</span>
+                </div>
+                <div class="cat-card bg-lime">
+                    <div class="cat-icon">🥩</div>
+                    <h3>Мясо и птица</h3>
+                    <span>более 60 товаров</span>
+                </div>
+                <div class="cat-card bg-mint">
+                    <div class="cat-icon">🐟</div>
+                    <h3>Рыба и морепродукты</h3>
+                    <span>более 40 товаров</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ЭКРАН 3: Преимущества -->
+    <section id="benefits" class="section benefits-bg">
+        <div class="container grid-4">
+            <div class="benefit-item">
+                <span class="benefit-icon">🚚</span>
+                <div>
+                    <h4>Быстрая доставка</h4>
+                    <p>Привезем заказ от 45 минут до вашей двери</p>
+                </div>
+            </div>
+            <div class="benefit-item">
+                <span class="benefit-icon">🌱</span>
+                <div>
+                    <h4>Только свежее</h4>
+                    <p>Проверяем сроки годности перед отправкой</p>
+                </div>
+            </div>
+            <div class="benefit-item">
+                <span class="benefit-icon">💳</span>
+                <div>
+                    <h4>Удобная оплата</h4>
+                    <p>Картой на сайте или курьеру при получении</p>
+                </div>
+            </div>
+            <div class="benefit-item">
+                <span class="benefit-icon">🎁</span>
+                <div>
+                    <h4>Бонусы и скидки</h4>
+                    <p>Кэшбэк 5% с каждой покупки в «Поляне»</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ЭКРАН 4: Хиты продаж -->
+    <section id="hits" class="section">
+        <div class="container">
+            <h2 class="section-title">Хиты продаж</h2>
+            <div class="grid-4">
+                <!-- Карточка 1 -->
+                <div class="product-card">
+                    <span class="badge badge-yellow">Хит</span>
+                    <div class="product-img">🥑</div>
+                    <h3>Авокадо Хасс, 2 шт</h3>
+                    <p class="weight">250 г</p>
+                    <div class="price-row">
+                        <span class="price">249 ₽</span>
+                    </div>
+                    <button class="btn-buy" onclick="addToCart('Авокадо Хасс', 249)">В корзину</button>
+                </div>
+
+                <!-- Карточка 2 -->
+                <div class="product-card">
+                    <span class="badge badge-yellow">Хит</span>
+                    <div class="product-img">🍅</div>
+                    <h3>Томаты розовые</h3>
+                    <p class="weight">500 г</p>
+                    <div class="price-row">
+                        <span class="price">189 ₽</span>
+                    </div>
+                    <button class="btn-buy" onclick="addToCart('Томаты розовые', 189)">В корзину</button>
+                </div>
+
+                <!-- Карточка 3 -->
+                <div class="product-card">
+                    <span class="badge badge-yellow">Хит</span>
+                    <div class="product-img">🧀</div>
+                    <h3>Сыр фермерский</h3>
+                    <p class="weight">300 г</p>
+                    <div class="price-row">
+                        <span class="price">320 ₽</span>
+                    </div>
+                    <button class="btn-buy" onclick="addToCart('Сыр фермерский', 320)">В корзину</button>
+                </div>
+
+                <!-- Карточка 4 -->
+                <div class="product-card">
+                    <span class="badge badge-yellow">Хит</span>
+                    <div class="product-img">🍌</div>
+                    <h3>Бананы спелые</h3>
+                    <p class="weight">1 кг</p>
+                    <div class="price-row">
+                        <span class="price">119 ₽</span>
+                    </div>
+                    <button class="btn-buy" onclick="addToCart('Бананы спелые', 119)">В корзину</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ЭКРАН 5: Новые поступления -->
+    <section id="new" class="section">
+        <div class="container">
+            <h2 class="section-title">Новые поступления</h2>
+            <div class="grid-4">
+                <div class="product-card">
+                    <span class="badge badge-green">Новинка</span>
+                    <div class="product-img">🍓</div>
+                    <h3>Клубника садовая</h3>
+                    <p class="weight">400 г</p>
+                    <div class="price-row">
+                        <span class="price">350 ₽</span>
+                    </div>
+                    <button class="btn-buy" onclick="addToCart('Клубника садовая', 350)">В корзину</button>
+                </div>
+
+                <div class="product-card">
+                    <span class="badge badge-green">Новинка</span>
+                    <div class="product-img">🥖</div>
+                    <h3>Багет французский</h3>
+                    <p class="weight">280 г</p>
+                    <div class="price-row">
+                        <span class="price">75 ₽</span>
+                    </div>
+                    <button class="btn-buy" onclick="addToCart('Багет французский', 75)">В корзину</button>
+                </div>
+
+                <div class="product-card">
+                    <span class="badge badge-green">Новинка</span>
+                    <div class="product-img">🍯</div>
+                    <h3>Мёд цветочный</h3>
+                    <p class="weight">500 г</p>
+                    <div class="price-row">
+                        <span class="price">490 ₽</span>
+                    </div>
+                    <button class="btn-buy" onclick="addToCart('Мёд цветочный', 490)">В корзину</button>
+                </div>
+
+                <div class="product-card">
+                    <span class="badge badge-green">Новинка</span>
+                    <div class="product-img">🥗</div>
+                    <h3>Салат Айсберг</h3>
+                    <p class="weight">1 шт</p>
+                    <div class="price-row">
+                        <span class="price">135 ₽</span>
+                    </div>
+                    <button class="btn-buy" onclick="addToCart('Салат Айсберг', 135)">В корзину</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ЭКРАН 6: Форма обратной связи / Скидка -->
+    <section id="contacts" class="section promo-section">
+        <div class="container promo-box">
+            <h2>Получите скидку 15% на первый заказ!</h2>
+            <p>Оставьте свой номер телефона, и мы пришлем промокод в СМС.</p>
+            <form id="promo-form" class="promo-form">
+                <input type="text" id="user-name" placeholder="Ваше имя" required>
+                <input type="tel" id="user-phone" placeholder="Ваш телефон" required>
+                <button type="submit" class="btn-green">Получить скидку</button>
+            </form>
+            <p id="form-message" class="form-msg"></p>
+        </div>
+    </section>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div>
+                <h3>🌿 Поляна</h3>
+                <p>Свежие продукты каждый день.</p>
+            </div>
+            <div>
+                <p>Телефон: +7 (999) 123-45-67</p>
+                <p>Ежедневно с 08:00 до 23:00</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
